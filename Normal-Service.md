@@ -2,26 +2,12 @@
   
 | **`𝙲𝚘𝚗𝚝𝚎𝚗𝚝𝚜`** |
 | ---------- |
+| [`Defining Service class`](https://github.com/devrath/droid-component-services/wiki/Normal-Service#defining-service-class) |
 | [`Stating service`](https://github.com/devrath/droid-component-services/wiki/Normal-Service#stating-service) |
 | [`Stopping service`](https://github.com/devrath/droid-component-services/wiki/Normal-Service#stopping-service) |
-| [`Defining Service class`](https://github.com/devrath/droid-component-services/wiki/Normal-Service#defining-service-class) |
 
 </div>
 
-
-
-
-## `Stating service`
-```kotlin
-val intent = Intent(cxt, NormalDownloadService::class.java)
-cxt.startService(intent)
-```
-
-## `Stopping service`
-```kotlin
-val intent = Intent(cxt,NormalDownloadService::class.java)
-cxt.stopService(intent)
-```
 
 ## `Defining Service class`
 ```kotlin
@@ -103,4 +89,16 @@ class NormalDownloadService : Service() {
      */
 
 }
+```
+
+## `Stating service`
+```kotlin
+val intent = Intent(cxt, NormalDownloadService::class.java)
+cxt.startService(intent)
+```
+
+## `Stopping service`
+```kotlin
+val intent = Intent(cxt,NormalDownloadService::class.java)
+cxt.stopService(intent)
 ```
