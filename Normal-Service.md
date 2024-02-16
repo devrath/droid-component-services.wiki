@@ -92,6 +92,19 @@ class NormalDownloadService : Service() {
 }
 ```
 ## `Determining how the service should function`
+_In the `onStartCommand` basically we try to return a flag of the below types instead of calling `super.onStartCommand(intent, flags, startId)`_
+#### `START_STICKY`
+* This type of service are priority service.
+* Here we can ensure that the service is completed even if the activity that has started is destroyed.
+* Sometimes the system kills the service on its own because the `oreo` and `post-oreo` only limited number of services can run in the background. When the service is killed, This flag restarts the service, and `onStartCommand` is invoked again. All the calculated data stored is lost since it is a fresh copy and the `intent` is `null` on subsequent starting of the service.
+
+#### `START_REDELIVER_INTENT`
+* This is the same as `START_STICKY` but here if the service is abruptly stopped before completion, It will be restarted.
+* In addition it will give the previous `intent` here instead as `null`
+
+#### `START_NOT_STICKY`
+* This type of service are non-priority service.
+* Here if the service is somehow killed before completion, It is not restarted again
 
 
 ## `Stating service`
