@@ -2,6 +2,7 @@
 * In Android, We use job-Schedular to schedular to execute tasks in the background
 * Here we can Pass the parameters like when the tasks need to be executed, battery condition, etc..
 * Job Scheduler is not deprecated in Android
+* Once the job is completed, The job scheduler is completed
 
 ### `Using the JobScheduler in Android comes with both advantages and disadvantages. Let's explore these aspects`:
 
