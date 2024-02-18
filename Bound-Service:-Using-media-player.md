@@ -4,19 +4,19 @@
 | ---------- |
 | [`Defining Bound class`](https://github.com/devrath/droid-component-services/wiki/Bound-Service:-Using-media-player#defining-bound-class) |
 | [`Where the bound service is useful`](https://github.com/devrath/droid-component-services/wiki/Bound-Service:-Using-media-player#where-the-bound-service-is-useful) |
-| [`Establishing the connection between Bound service and the view`]() |
+| [`Establishing the connection between Bound service and the view`](https://github.com/devrath/droid-component-services/wiki/Bound-Service:-Using-media-player#establishing-the-connection-between-bound-service-and-the-view) |
 
 </div>
 
 
-## `Defining Bound class`
+### `Defining Bound class`
 * `Bound service` is a service that helps communicate between different Android components with a background service.
 * We use this usually when we want to communicate with the service, Send a request to the service, and receive a response from it. 
 
-## `Where the bound service is useful`
+### `Where the bound service is useful`
 * The bound service is used to perform the long-running operation and during this course needs to maintain the communication between the service and the component it is bound to.
 * Bound services are especially useful in scenarios where the lifecycle of the service is tied to a component.
 * Also the bound service is a good and better way to communicate between different processes when compared with tarted services.
 
-## `Establishing the connection between Bound service and the view`
+### `Establishing the connection between Bound service and the view`
 
