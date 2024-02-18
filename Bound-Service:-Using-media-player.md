@@ -38,4 +38,9 @@ bindService(
 unbindService(serviceConnection)
 ```
 #### `3`. Define our service connection
+* The service connection is responsible for establishing the connection between the `service` and the `view` that is bound to the service.
+* We pass this service connection reference while binding to the service and unbinding from the service.
+* When we `bind` the service to the view, `onCreate()` and `onBind()` is triggered in the service class.
+* Once the above methods are triggered `onServiceConnected()` is notified in the service connection object.
+* When we do `unBindService()` then the `onServiceDisconnected()` is triggered.
   
