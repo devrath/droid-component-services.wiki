@@ -19,6 +19,7 @@
 * Also the bound service is a good and better way to communicate between different processes when compared with tarted services.
 
 ### `Establishing the connection between Bound service and the view`
+![Untitled Diagram drawio](https://github.com/devrath/droid-component-services/assets/1456191/ce5b5a0b-0dc0-4cbf-a028-ce51921e58e7)
 #### `1`. Define our `CustomService` class that extends the `service` class.
   * In-class we can use `onCreate()`,`onBind()` and `onDestroy()` overridden methods.
   * Now instead of returning null in the `onBind()` method like how we do in the `started` service, Instead we shall return an implementation of `Binder`.
