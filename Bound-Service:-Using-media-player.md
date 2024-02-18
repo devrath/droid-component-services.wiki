@@ -19,11 +19,11 @@
 * Also the bound service is a good and better way to communicate between different processes when compared with tarted services.
 
 ### `Establishing the connection between Bound service and the view`
-#### Define our `CustomService` class that extends the `service` class.
+#### `1`. Define our `CustomService` class that extends the `service` class.
   * In-class we can use `onCreate()`,`onBind()` and `onDestroy()` overridden methods.
   * Now instead of returning null in the `onBind()` method like how we do in the `started` service, Instead we shall return an implementation of `Binder`.
     * Inside the Binder definition, We shall return the instance of our service class.
-#### Define our view of class
+#### `2`. Define our view of class
   * In the view class we can bind and unbind the service.
   * In our player example, we bind in `onStart()` method.
 ```kotlin
@@ -37,5 +37,5 @@ bindService(
 ```kotlin
 unbindService(serviceConnection)
 ```
-#### Define our service connection
+#### `3`. Define our service connection
   
