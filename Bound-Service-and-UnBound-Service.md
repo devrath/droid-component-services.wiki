@@ -1,3 +1,10 @@
+* `Contents`
+  * [Pictorial Representation]()
+  * [How both services work]()
+  * [Services can be started + Bound in combination]()
+  * [Differences]()
+
+
 ## `Pictorial Representation`
 
 <div align="center">
@@ -38,7 +45,7 @@
 
 </div>
 
-* Stopping the service of this type involves calling `unBind()` so all the clients are unbound to the UI component.
+* Stopping a service of this type involves calling `unBind()` so all the clients are unbound to the UI component.
 * Only then the `onDestroy` is called.
 
 
