@@ -21,6 +21,7 @@
 * At this moment `Client is bound to the service`.
 * Then to stop the service `unBind()` method will be called. Finally `onDestroy()` is called. 
 
+## `Services can be started + Bound in combination`
 
 
 ## `Differences`
