@@ -1,8 +1,29 @@
+## `Pictorial Representation`
+
 <div align="center">
   
 ![diagram](https://github.com/devrath/droid-component-services/assets/1456191/d55c4983-6740-4cab-a288-e4ab15b7ffe7)
 
 </div>
+
+## `How both services work`
+#### `Started Service`
+* We start the service by calling `startService()` and passing a intent for it.
+* If a service is not started, Then `onCreate()` is called from the lifecycle and then `onStartCommand()` is triggered.
+* If the service is already running, Then the `onCreate()` is not triggered and just the `onStartCommand()` is triggered.
+* Now at this moment the service is running
+* When the started service is stopped, the `onDestroy()` method is called. Now the service gets shut down.
+
+#### `Bound Service`
+* We start the service by calling `bindService()`.
+* If a service is not started, Then `onCreate()` is called from the lifecycle and then `onBind()` is triggered.
+* If the service is already running, Then the `onCreate()` is not triggered and just the `onBind()` is triggered.
+* At this moment `Client is bound to the service`.
+* Then to stop the service `unBind()` method will be called. Finally `onDestroy()` is called. 
+
+
+
+## `Differences`
 
 | Feature                  | Unbound Services                               | Bound Services                                   |
 |--------------------------|------------------------------------------------|--------------------------------------------------|
