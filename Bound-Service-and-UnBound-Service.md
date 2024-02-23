@@ -28,14 +28,17 @@
 <img width="386" alt="Screenshot 2024-02-23 at 8 13 58 PM" src="https://github.com/devrath/droid-component-services/assets/1456191/3053649f-8ea4-4b48-833e-1a214e5ea3aa">
 
 </div>
+
 * Services can be `started` and `bounded` in combination
 * Say we have started the service by calling `startservice()`, We can call `bindService()` on the same service and thus make a UI component bound to it.
+
 <div align="center">
   
 <img width="433" alt="Screenshot 2024-02-23 at 8 25 56 PM" src="https://github.com/devrath/droid-component-services/assets/1456191/cbbad7f0-7ce8-41d6-87e9-dc28d4e079fd">
 
 </div>
-* Stopping the service of this type involves calling `unBind()` so all the clients are unbinded to the UI component.
+
+* Stopping the service of this type involves calling `unBind()` so all the clients are unbound to the UI component.
 * Only then the `onDestroy` is called.
 
 
